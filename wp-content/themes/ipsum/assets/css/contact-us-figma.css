@@ -1,0 +1,306 @@
+/* ==========================================================================
+   Page stylesheet: Contact Us (wrapper: .page-contact-us-figma)
+   Figma: YtZPX1kEav1M72TIPmAQKz — desktop 1:8, mobile 1:498/1:499
+   ========================================================================== */
+
+/* Layout recovery: intro inner was computing 0px width after p4 class merge */
+.page-contact-us-figma[data-id="1ebee40d"],
+.page-contact-us-figma [data-id="1ebee40d"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  flex-wrap: nowrap !important;
+}
+
+.page-contact-us-figma [data-id="1ebee40d"] > .e-con {
+  width: 100%;
+  max-width: 100%;
+}
+
+.page-contact-us-figma [data-id="68443624"] {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-d);
+  box-sizing: border-box;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 40px;
+}
+
+.page-contact-us-figma [data-id="40bca629"],
+.page-contact-us-figma [data-id="366e7d90"] {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.page-contact-us-figma [data-id="fd1c81a3"],
+.page-contact-us-figma [data-id="fb006d6d"] {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-d);
+  box-sizing: border-box;
+}
+
+.page-contact-us-figma {
+  --container-max: 1393px;
+  --gutter-d: 124px;
+  --gutter-d-end: 123px;
+  --gutter-t: 65px;
+  --gutter-m: 20px;
+  --color-brand: #b06d3e;
+  --color-text-muted: #58585a;
+  --font-main: Manrope, sans-serif;
+  --map-h-d: 370px;
+  --map-h-t: 380px;
+  --map-h-m: 320px;
+  font-family: var(--font-main);
+}
+
+.page-contact-us-figma :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
+  margin: 0;
+}
+
+.page-contact-us-figma img {
+  display: block;
+}
+
+/* Hide legacy Google Maps widget; iframe printed via theme hook */
+.page-contact-us-figma .contact-us-figma-map .elementor-widget-google_maps {
+  display: none !important; /* V3 widget; MCP cannot style — map iframe hook */
+}
+
+.page-contact-us-figma .contact-us-figma-map-embed iframe {
+  display: block;
+  width: 100%;
+  height: var(--map-h-d);
+  border: 0;
+}
+
+.page-contact-us-figma .contact-us-figma-members-logos img,
+.page-contact-us-figma [data-id="4e8d59c2"] img {
+  filter: grayscale(1);
+}
+
+.page-contact-us-figma .contact-us-figma-members-logos {
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+@media (max-width: 1024px) {
+  .page-contact-us-figma .contact-us-figma-map-embed iframe {
+    height: var(--map-h-t);
+  }
+
+  .page-contact-us-figma [data-id="68443624"],
+  .page-contact-us-figma [data-id="fd1c81a3"],
+  .page-contact-us-figma [data-id="fb006d6d"],
+  .page-contact-us-figma [data-id="4611454b"],
+  .page-contact-us-figma [data-id="599e6cd"] {
+    padding-inline: var(--gutter-t) !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .page-contact-us-figma [data-id="595d5ca5"],
+  .page-contact-us-figma [data-id="29deb38"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-inline: var(--gutter-t) !important;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-contact-us-figma {
+    --gutter-m-active: 48px;
+  }
+
+  .page-contact-us-figma .contact-us-figma-map-embed iframe {
+    height: var(--map-h-m);
+  }
+
+  /* Shared mobile gutter (Figma mobile frame ~48px inset on body sections) */
+  .page-contact-us-figma [data-id="68443624"],
+  .page-contact-us-figma [data-id="fd1c81a3"],
+  .page-contact-us-figma [data-id="fb006d6d"],
+  .page-contact-us-figma [data-id="4611454b"],
+  .page-contact-us-figma [data-id="539e67e"],
+  .page-contact-us-figma [data-id="599e6cd"] {
+    padding-inline: var(--gutter-m-active) !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .page-contact-us-figma [data-id="595d5ca5"],
+  .page-contact-us-figma [data-id="29deb38"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-inline: var(--gutter-m-active) !important;
+    box-sizing: border-box;
+  }
+
+  .page-contact-us-figma [data-id="bc38fa19"] {
+    padding-block-start: 48px !important;
+    padding-block-end: 48px !important;
+    padding-inline: 0 !important;
+  }
+
+  .page-contact-us-figma [data-id="1baee18b"] {
+    padding-block: 48px !important;
+  }
+
+  .page-contact-us-figma [data-id="9e0cbd73"] {
+    padding-block-end: 48px !important;
+  }
+
+  /* Intro: stack intro → form → social (Figma mobile order) */
+  .page-contact-us-figma [data-id="68443624"] {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    gap: 24px !important;
+    align-items: stretch !important;
+  }
+
+  .page-contact-us-figma [data-id="40bca629"] {
+    display: contents;
+  }
+
+  .page-contact-us-figma [data-id="f8749395"] {
+    order: 1;
+  }
+
+  .page-contact-us-figma [data-id="4395f99b"] {
+    order: 2;
+  }
+
+  .page-contact-us-figma [data-id="d052cf94"] {
+    order: 3;
+    width: 100%;
+  }
+
+  .page-contact-us-figma [data-id="f8fce685"] {
+    order: 4;
+    width: 100%;
+  }
+
+  .page-contact-us-figma [data-id="366e7d90"] {
+    order: 5;
+    flex: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin-top: 0 !important;
+    box-sizing: border-box;
+  }
+
+  .page-contact-us-figma [data-id="ce4ec6ce"] {
+    order: 6;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  /* Contact row labels uppercase on mobile */
+  .page-contact-us-figma [data-id="f8fce685"] strong {
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  /* Hours + communities: stacked */
+  .page-contact-us-figma [data-id="fb006d6d"] {
+    flex-direction: column !important;
+    gap: 32px !important;
+    align-items: stretch !important;
+  }
+
+  .page-contact-us-figma [data-id="3d842782"],
+  .page-contact-us-figma [data-id="84b84c30"] {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .page-contact-us-figma [data-id="7cd0ea07"] {
+    justify-content: center !important;
+    width: 100%;
+  }
+
+  .page-contact-us-figma [data-id="c1d047ce"] {
+    text-transform: uppercase;
+  }
+
+  /* Members strip: cropped carousel (3-up) */
+  .page-contact-us-figma [data-id="4e8d59c2"] {
+    width: 100% !important;
+    overflow: hidden;
+    mask-image: linear-gradient(
+      90deg,
+      transparent,
+      #000 12%,
+      #000 88%,
+      transparent
+    );
+  }
+
+  .page-contact-us-figma [data-id="4e8d59c2"] img {
+    width: 180% !important;
+    max-width: none !important;
+    height: auto !important;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  /* CTA + hero typography */
+  .page-contact-us-figma [data-id="15f1d9dc"] {
+    font-size: 48px !important;
+    text-transform: uppercase;
+  }
+
+  .page-contact-us-figma [data-id="f8749395"],
+  .page-contact-us-figma [data-id="4395f99b"] {
+    text-transform: uppercase;
+  }
+
+  .page-contact-us-figma [data-id="8c6322a"] {
+    font-size: 24px !important;
+    line-height: 32px !important;
+    text-align: center;
+  }
+
+  .page-contact-us-figma [data-id="539e67e"] {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center;
+    gap: 16px !important;
+  }
+
+  /* Top utility bar: compact */
+  .page-contact-us-figma [data-id="1094183f"] {
+    min-height: 0 !important;
+    padding-block: 8px !important;
+  }
+
+  .page-contact-us-figma [data-id="595d5ca5"] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .page-contact-us-figma [data-id="d136b071"] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px !important;
+  }
+
+  .page-contact-us-figma [data-id="309cbd40"] {
+    align-self: flex-start;
+  }
+
+  .page-contact-us-figma [data-id="350717ee"] {
+    width: 160px !important;
+    height: auto !important;
+  }
+}

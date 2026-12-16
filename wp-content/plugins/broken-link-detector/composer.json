@@ -1,0 +1,12 @@
+{
+    "name": "brainvire/broken-link-detector",
+    "description": "Broken Link Detector WordPress plugin dependencies",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^2.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

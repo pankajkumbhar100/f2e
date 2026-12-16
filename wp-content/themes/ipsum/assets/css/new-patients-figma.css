@@ -1,0 +1,171 @@
+/* New Patients (new-patients-figma) — wrapper: .elementor-page-214 / .page-new-patients-figma */
+
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+.elementor-page-214,
+.elementor-page-214 .page-new-patients-figma {
+  --container-max: 1318px;
+  --gutter-d: 166px;
+  --gutter-t: 18px;
+  --gutter-m: 18px;
+  --color-brand: #b06d3e;
+  --color-muted: #58585a;
+  --color-nav-bg: #f5f5f5;
+  --color-white: #ffffff;
+  --color-forms-bg: #f5f5f5;
+  --font-main: Manrope;
+}
+
+.elementor-page-214 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
+  margin: 0;
+}
+
+.elementor-page-214 img {
+  display: block;
+  max-width: 100%;
+}
+
+.elementor-page-214 .page-new-patients-figma {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  gap: 0;
+  align-items: stretch;
+  font-family: Manrope, sans-serif;
+}
+
+.elementor-page-214 .npf-inner {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--gutter-d);
+  padding-right: var(--gutter-d);
+  box-sizing: border-box;
+}
+
+.elementor-page-214 .npf-hero-overlay,
+.elementor-page-214 .elementor-element-206b6243::before {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(176, 109, 62, 0.7);
+  pointer-events: none;
+  content: "";
+}
+
+.elementor-page-214 .elementor-element-206b6243 {
+  position: relative;
+  min-height: 387px;
+}
+
+.elementor-page-214 .elementor-element-1f6d27b0 {
+  position: relative;
+}
+
+.elementor-page-214 .elementor-element-1f6d27b0::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(176, 109, 62, 0.55);
+  pointer-events: none;
+}
+
+.elementor-page-214 .elementor-element-dfebbe58 h2,
+.elementor-page-214 .elementor-element-8177a62d h2,
+.elementor-page-214 .elementor-element-24bd77bc h2 {
+  white-space: nowrap;
+}
+
+.elementor-page-214 .npf-photo-overlap {
+  margin-bottom: -200px;
+}
+
+.elementor-page-214 .npf-cards-overlap {
+  margin-top: -160px;
+}
+
+.elementor-page-214 .npf-card-plus {
+  margin-top: -24px;
+}
+
+.elementor-page-214 .npf-members-logos img {
+  filter: grayscale(100%);
+  object-fit: contain;
+}
+
+.elementor-page-214 .npf-nav-mobile {
+  display: none;
+}
+
+.elementor-page-214 .npf-nav-panel {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.elementor-page-214.npf-menu-open .npf-nav-panel {
+  display: flex;
+}
+
+/* HOME active nav — approved */
+.elementor-page-214 .elementor-element-ac38b9b3,
+.elementor-page-214 .elementor-element-ac38b9b3 p {
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+.elementor-page-214 .npf-card-title {
+  white-space: nowrap;
+}
+
+@media (max-width: 1024px) {
+  .elementor-page-214 .npf-inner {
+    padding-left: var(--gutter-t);
+    padding-right: var(--gutter-t);
+  }
+
+  .elementor-page-214 .npf-util-row {
+    display: none;
+  }
+
+  .elementor-page-214 .npf-nav-desktop {
+    display: none;
+  }
+
+  .elementor-page-214 .npf-nav-mobile {
+    display: flex;
+  }
+
+  .elementor-page-214 .npf-intro-cols {
+    flex-direction: column;
+  }
+
+  .elementor-page-214 .npf-cards-row {
+    flex-direction: column;
+  }
+
+  .elementor-page-214 .npf-forms-cols {
+    flex-direction: column;
+  }
+
+  .elementor-page-214 .npf-footer-cols {
+    flex-direction: column;
+  }
+
+  .elementor-page-214 .npf-photo-overlap {
+    margin-bottom: -120px;
+  }
+
+  .elementor-page-214 .npf-cards-overlap {
+    margin-top: -80px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementor-page-214 .npf-inner {
+    padding-left: var(--gutter-m);
+    padding-right: var(--gutter-m);
+  }
+}

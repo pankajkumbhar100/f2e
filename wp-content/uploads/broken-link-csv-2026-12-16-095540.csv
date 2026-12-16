@@ -1,0 +1,9 @@
+﻿"Status Code","Link URL","Replace With","Found On"
+200,http://localhost/f2e/wp-admin/,,http://localhost/f2e/index.php/sample-page/
+200,http://localhost/f2e/,,http://localhost/f2e/?page_id=9
+404,http://localhost/f2e/?page_id=9,,http://localhost/f2e/?page_id=9
+200,http://localhost/f2e/,,http://localhost/f2e/index.php/new-patients-figma-2/
+200,http://localhost/f2e/?page_id=42,,http://localhost/f2e/index.php/new-patients-figma-2/
+200,http://localhost/f2e/,,http://localhost/f2e/?page_id=53
+200,http://localhost/f2e/?php%20echo%20esc_url(%20get_parent_theme_file_uri(%20'assets/images/ipsum-polygons.webp'%20)%20);%20?,,theme:/var/www/html/f2e/wp-content/themes/ipsum/patterns/cta-membership.php
+200,http://localhost/f2e/?php%20echo%20esc_url(%20get_parent_theme_file_uri(%20'assets/images/ipsum-monobloc.webp'%20)%20);%20?,,theme:/var/www/html/f2e/wp-content/themes/ipsum/patterns/page-soon.php

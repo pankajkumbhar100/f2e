@@ -1,0 +1,1750 @@
+{
+    "generated_at": "2026-12-16T17:04:30+00:00",
+    "source_post_id": 113,
+    "reference_slug": "p4",
+    "theme_wrapper_class": "page-p4",
+    "css_sources": [
+        "post-113",
+        "p4-theme",
+        "local-300-desktop",
+        "local-300-tablet",
+        "local-300-mobile"
+    ],
+    "theme_css_variables": {
+        "container-max": "1393px",
+        "gutter-d": "124px",
+        "gutter-d-end": "123px",
+        "gutter-t": "65px",
+        "gutter-m": "65px",
+        "card-gap-d": "57px",
+        "card-gap-d-2": "60px",
+        "card-stack-gap-m": "40.24px",
+        "hero-h-d": "379px",
+        "header-h-d": "197px",
+        "color-brand": "#b06d3e",
+        "color-text-muted": "#58585a",
+        "font-main": "Manrope, sans-serif"
+    },
+    "sections": {
+        "S0-header": {
+            "element_id": "1967715e",
+            "root_class": "e-b4212c41-4b34",
+            "root_css": {
+                "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:0px;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "1967715e",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-b4212c41-4b34",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:0px;"
+                    }
+                },
+                {
+                    "element_id": "1094183f",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-8e925aa3-403f",
+                    "css": {
+                        "local-300-desktop": "width:100%;min-height:67px;padding:0px;margin:0px;background-color:#b06d3e;display:flex;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "595d5ca5",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-6ec0ae7-a916",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;gap:16px;justify-content:space-between;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "d136b071",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-329cb9a8-e000",
+                    "css": {
+                        "local-300-desktop": "padding:0px;margin:0px;display:flex;gap:28px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "e4caca1",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-1036ca64-6293",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:8px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "676bfe31",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-11086e23-2ca3",
+                    "css": {
+                        "local-300-desktop": "width:12px;height:16px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "2e890968",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-41e12262-4c97",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#ffffff;line-height:1;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "36a1d3bb",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-68734b82-ac3f",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:8px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "fd607f8",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-d9102383-c595",
+                    "css": {
+                        "local-300-desktop": "width:15px;height:12px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "5fe499e9",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-63493a66-8731",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#ffffff;line-height:1;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "345c6e39",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-548ecf72-1ef4",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:8px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "dd3290b3",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-b88f1038-ed04",
+                    "css": {
+                        "local-300-desktop": "width:14px;height:14px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "2bc6d9ac",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-5a4aa821-3425",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#ffffff;line-height:1;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "e6c4ae73",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-b0820caf-e046",
+                    "css": {
+                        "local-300-desktop": "width:14px;height:8px;color:#ffffff;display:none;"
+                    }
+                },
+                {
+                    "element_id": "309cbd40",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-bfdeb63-2e1f",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:10px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "6e72264c",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-35db607b-d817",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "3f1d3609",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-3192433d-b90d",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "d5af5df5",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-9a031d55-69c0",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "db243e9d",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-3376451a-838a",
+                    "css": {
+                        "local-300-desktop": "width:100%;min-height:130px;padding:0px;margin:0px;background-color:#f5f5f5;display:flex;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "29deb38",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-65e443dd-bffd",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;gap:24px;justify-content:space-between;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "350717ee",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-79bb2ce4-b17f",
+                    "css": {
+                        "local-300-desktop": "width:229px;height:80px;object-fit:contain;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "77d177f0",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-103e473a-ab3e",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:22px;flex-wrap:nowrap;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "b8b570ca",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-ff8466f5-b359",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:14px;color:#b06d3e;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "619513e3",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-e005e2e3-cec5",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:6px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "d1c11e02",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-48246b88-81b4",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "8b05f1c6",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-e10578c-d15e",
+                    "css": {
+                        "local-300-desktop": "width:11px;height:6px;color:#58585a;"
+                    }
+                },
+                {
+                    "element_id": "a02afa6b",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-995e1f66-414c",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:6px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "f52b79a2",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-b1237fa9-5b95",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "b6b1a837",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-3a0790db-31fb",
+                    "css": {
+                        "local-300-desktop": "width:11px;height:6px;color:#58585a;"
+                    }
+                },
+                {
+                    "element_id": "33988b4e",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-c28bea4b-c499",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "2dddb67f",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-2b31cd06-3a9f",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "d31099eb",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-b93edf78-5c77",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "3320367a",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-f0e570e8-d2b9",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "59e6c2f2",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-72bbe68d-8577",
+                    "css": {
+                        "local-300-desktop": "width:278px;height:51px;padding:0px;margin:0px;border-radius:6px;background-color:#b06d3e;box-shadow:0px 1px 2px 0px #19213d14;display:flex;gap:10px;flex:0 0 auto;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "7b2b8b8f",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-95548405-43b5",
+                    "css": {
+                        "local-300-desktop": "width:15px;height:15px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "4df13d7b",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-539f9043-8ec0",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:14px;color:#ffffff;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "e182049f",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-31f0e257-c668",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#58585a;display:none;"
+                    }
+                }
+            ]
+        },
+        "S2-hero": {
+            "element_id": "bcd0b722",
+            "root_class": "e-150fd1e6-e07d",
+            "root_css": {
+                "local-300-desktop": "width:100%;min-height:379px;overflow:hidden;position:relative;padding:0px;margin:0px;background-image:url(\"http://localhost/f2e/wp-content/uploads/2026/12/p2-hero-patients.jpg\");background-repeat:repeat;background-attachment:scroll;background-size:cover;background-position:center center;display:flex;flex-direction:column;gap:18px;justify-content:center;align-items:center;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "bcd0b722",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-150fd1e6-e07d",
+                    "css": {
+                        "local-300-desktop": "width:100%;min-height:379px;overflow:hidden;position:relative;padding:0px;margin:0px;background-image:url(\"http://localhost/f2e/wp-content/uploads/2026/12/p2-hero-patients.jpg\");background-repeat:repeat;background-attachment:scroll;background-size:cover;background-position:center center;display:flex;flex-direction:column;gap:18px;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "b863021f",
+                    "elType": "e-div-block",
+                    "widgetType": "",
+                    "class": "e-a49f0377-60cd",
+                    "css": {
+                        "local-300-desktop": "width:100%;height:100%;position:absolute;padding:0px;margin:0px;background-color:#b06d3e;opacity:70%;"
+                    }
+                },
+                {
+                    "element_id": "9894ea81",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-1f91bb57-1042",
+                    "css": {
+                        "local-300-desktop": "width:auto;position:relative;z-index:1;padding:0px;margin:0px;display:flex;flex-direction:column;gap:18px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "15f1d9dc",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-3adfa8e0-4277",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:75px;color:#ffffff;text-align:center;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "3ae58a9b",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-36b32dd3-aaae",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:12px;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "e72cf816",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-92dfdc25-7a34",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:18px;color:#ffffff;line-height:18px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "63994bab",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-b1b6d6fd-6869",
+                    "css": {
+                        "local-300-desktop": "width:14px;height:14px;color:#ffffff;"
+                    }
+                }
+            ]
+        },
+        "S3-breadcrumb": {
+            "element_id": "2563aefc",
+            "root_class": "e-796a5aa-32f5",
+            "root_css": {
+                "local-300-desktop": "width:100%;padding-block-start:78px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#ffffff;display:flex;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "2563aefc",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-796a5aa-32f5",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding-block-start:78px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#ffffff;display:flex;"
+                    }
+                },
+                {
+                    "element_id": "4deef6ef",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-95672d04-8568",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;gap:12px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "e621582d",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-1788a3b2-5951",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585acc;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "da74e7a4",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-e17fde25-eeea",
+                    "css": {
+                        "local-300-desktop": "width:8px;height:8px;color:#b06d3e;transform:rotateX(0deg) rotateY(0deg) rotateZ(-90deg);"
+                    }
+                },
+                {
+                    "element_id": "20c443a",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-ae7a9ddf-df3a",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#b06d3e;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                }
+            ]
+        },
+        "S4-intro": {
+            "element_id": "bc38fa19",
+            "root_class": "e-807e90a0-5d6b",
+            "root_css": {
+                "local-300-desktop": "width:100%;padding-block-start:120px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#ffffff;display:flex;flex-direction:column;align-items:center;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "bc38fa19",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-807e90a0-5d6b",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding-block-start:120px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#ffffff;display:flex;flex-direction:column;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "68443624",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-bf9bcb01-4c82",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;gap:80px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "40bca629",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-1f30c46c-cb35",
+                    "css": {
+                        "local-300-desktop": "width:45%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:43px;"
+                    }
+                },
+                {
+                    "element_id": "f8749395",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-5f6b763a-e282",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:26px;color:#b06d3e;line-height:36px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "4395f99b",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-815d3c79-bc42",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:500;font-size:55px;color:#58585a;line-height:69px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "d052cf94",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-e35f69d3-4a65",
+                    "css": {
+                        "local-300-desktop": "width:47%;padding-block-start:43px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;display:flex;flex-direction:column;gap:22px;"
+                    }
+                },
+                {
+                    "element_id": "fd06ac3e",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-dcba8d10-ccdc",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#58585a;line-height:32px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "2970ac22",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-bc902ef7-f9cd",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#58585a;line-height:32px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "ea721a3e",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-b0074177-5cd5",
+                    "css": {
+                        "local-300-desktop": "width:100%;height:559px;max-width:1393px;object-fit:cover;padding:0px;margin-block-start:157px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;border-radius:6px;"
+                    }
+                }
+            ]
+        },
+        "S5-first-visit-cards": {
+            "element_id": "3faf01e6",
+            "root_class": "e-7ee39edd-8830",
+            "root_css": {
+                "local-300-desktop": "width:100%;position:relative;padding-block-start:325px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin-block-start:-240px;margin-block-end:0px;margin-inline-start:0px;margin-inline-end:0px;background-image:url(\"http://localhost/f2e/wp-content/uploads/2026/12/p2-first-visit-bg.jpg\");background-repeat:repeat;background-attachment:scroll;background-size:cover;background-position:center center;display:flex;flex-direction:column;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "3faf01e6",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-7ee39edd-8830",
+                    "css": {
+                        "local-300-desktop": "width:100%;position:relative;padding-block-start:325px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin-block-start:-240px;margin-block-end:0px;margin-inline-start:0px;margin-inline-end:0px;background-image:url(\"http://localhost/f2e/wp-content/uploads/2026/12/p2-first-visit-bg.jpg\");background-repeat:repeat;background-attachment:scroll;background-size:cover;background-position:center center;display:flex;flex-direction:column;"
+                    }
+                },
+                {
+                    "element_id": "13954a7b",
+                    "elType": "e-div-block",
+                    "widgetType": "",
+                    "class": "e-6553e8a3-866e",
+                    "css": {
+                        "local-300-desktop": "width:100%;height:100%;position:absolute;inset-block-start:0px;inset-inline-start:0px;padding:0px;margin:0px;background-color:#b06d3e;opacity:90%;"
+                    }
+                },
+                {
+                    "element_id": "b9f67d8e",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-6aaa040d-2769",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;position:relative;padding-block-start:0px;padding-block-end:80px;padding-inline-start:0px;padding-inline-end:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;flex-direction:column;gap:100px;"
+                    }
+                },
+                {
+                    "element_id": "dd977dab",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-4f7121ed-bfc2",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:80px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "4153f38e",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-380e0efb-ceb9",
+                    "css": {
+                        "local-300-desktop": "width:46%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:24px;"
+                    }
+                },
+                {
+                    "element_id": "1abd9cba",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-2a711c4d-1f9f",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:26px;color:#ffffff;line-height:36px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "9bece6f9",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-7eca3627-878c",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:500;font-size:55px;color:#ffffff;line-height:69px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "49cef34c",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-11c028-2d1a",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:32px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "73b5180f",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-facb32ed-e98c",
+                    "css": {
+                        "local-300-desktop": "width:48%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:24px;"
+                    }
+                },
+                {
+                    "element_id": "979b8ec9",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-753b44e3-9b14",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:26px;color:#ffffff;line-height:36px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "ee17478b",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-2f65f154-b61c",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:32px;"
+                    }
+                },
+                {
+                    "element_id": "d68b5ab7",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-af40e610-df26",
+                    "css": {
+                        "local-300-desktop": "width:50%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:18px;"
+                    }
+                },
+                {
+                    "element_id": "404de007",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-9f38bbed-c7b5",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:16px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "a5045f9c",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-dbcda8c6-ab9d",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "fea7a53e",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-e4031705-db88",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:30px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "17d133d9",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-7d0e64a-4bd4",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:16px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "8d7d62e8",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-1dedd907-344a",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "79eea61a",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-e70c3954-31ee",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:30px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "28f5d2b9",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-acb64fb5-f5df",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:16px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "ff9d94",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-d6996258-c775",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "f84da176",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-72e34abc-11f9",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:30px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "eaa273e0",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-53dee811-8b05",
+                    "css": {
+                        "local-300-desktop": "width:50%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:18px;"
+                    }
+                },
+                {
+                    "element_id": "a83cecc5",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-29a43c44-de5a",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:16px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "55510071",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-6991270f-1590",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "b6bf0b76",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-1164a585-7bfd",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:30px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "e02445e3",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-eb7a3d39-156b",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:16px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "31c87ad9",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-8f1ef5a5-d1cc",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "e23b2af3",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-bec80b13-57eb",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:30px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "8fb682fb",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-f1adb773-b878",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:16px;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "1b5d665f",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-d4e45141-e3a9",
+                    "css": {
+                        "local-300-desktop": "width:28px;height:28px;color:#ffffff;"
+                    }
+                },
+                {
+                    "element_id": "4b25a292",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-72e33c0-b3a8",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#ffffff;line-height:30px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "647ab78a",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-eb626650-792e",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:58px;align-items:stretch;"
+                    }
+                },
+                {
+                    "element_id": "a6f713b9",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-179da91f-8684",
+                    "css": {
+                        "local-300-desktop": "width:31%;min-height:447px;padding-block-start:40px;padding-block-end:40px;padding-inline-start:24px;padding-inline-end:24px;margin:0px;border-radius:10px;background-color:#ffffff;box-shadow:0px 4px 22.6px 0px #0000001a;display:flex;flex-direction:column;gap:24px;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "b1628de5",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-2b91e087-7570",
+                    "css": {
+                        "local-300-desktop": "width:140px;height:120px;object-fit:contain;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "43c50b7d",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-ea8a1473-4f25",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:500;font-size:28px;color:#58585a;line-height:36px;text-align:center;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "aa46981a",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-9457bbbe-75cb",
+                    "css": {
+                        "local-300-desktop": "width:18px;height:18px;color:#b06d3e;"
+                    }
+                },
+                {
+                    "element_id": "e08c8490",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-e486a5a5-f39e",
+                    "css": {
+                        "local-300-desktop": "width:31%;min-height:447px;padding-block-start:40px;padding-block-end:40px;padding-inline-start:24px;padding-inline-end:24px;margin:0px;border-radius:10px;background-color:#ffffff;box-shadow:0px 4px 22.6px 0px #0000001a;display:flex;flex-direction:column;gap:24px;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "cb7ccc17",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-dd066050-ace5",
+                    "css": {
+                        "local-300-desktop": "width:140px;height:120px;object-fit:contain;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "e54f2151",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-cc92c344-ae7a",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:500;font-size:28px;color:#58585a;line-height:36px;text-align:center;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "d7c6abf",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-fa5730a5-333d",
+                    "css": {
+                        "local-300-desktop": "width:18px;height:18px;color:#b06d3e;"
+                    }
+                },
+                {
+                    "element_id": "ed52c864",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-552e7555-d14a",
+                    "css": {
+                        "local-300-desktop": "width:31%;min-height:447px;padding-block-start:40px;padding-block-end:40px;padding-inline-start:24px;padding-inline-end:24px;margin:0px;border-radius:10px;background-color:#ffffff;box-shadow:0px 4px 22.6px 0px #0000001a;display:flex;flex-direction:column;gap:24px;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "69b76566",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-8d112235-8b0f",
+                    "css": {
+                        "local-300-desktop": "width:140px;height:120px;object-fit:contain;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "e65af2c7",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-99d5941-278c",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:500;font-size:28px;color:#58585a;line-height:36px;text-align:center;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "4d4e083d",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-3bce815b-e55e",
+                    "css": {
+                        "local-300-desktop": "width:18px;height:18px;color:#b06d3e;"
+                    }
+                }
+            ]
+        },
+        "S8-forms": {
+            "element_id": "8b781094",
+            "root_class": "e-867b25f7-e646",
+            "root_css": {
+                "local-300-desktop": "width:100%;padding-block-start:356px;padding-block-end:152px;padding-inline-start:0px;padding-inline-end:0px;margin-block-start:-212px;margin-block-end:0px;margin-inline-start:0px;margin-inline-end:0px;background-color:#f8f8f8;display:flex;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "8b781094",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-867b25f7-e646",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding-block-start:356px;padding-block-end:152px;padding-inline-start:0px;padding-inline-end:0px;margin-block-start:-212px;margin-block-end:0px;margin-inline-start:0px;margin-inline-end:0px;background-color:#f8f8f8;display:flex;"
+                    }
+                },
+                {
+                    "element_id": "3c95510e",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-191e4ad4-4f78",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;gap:80px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "6c96e3f5",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-9441ab71-a4eb",
+                    "css": {
+                        "local-300-desktop": "width:48%;height:596px;object-fit:cover;padding:0px;margin:0px;border-radius:6px;order:2;"
+                    }
+                },
+                {
+                    "element_id": "2ea5ec8d",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-620b1f9f-d85c",
+                    "css": {
+                        "local-300-desktop": "width:46%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:22px;align-items:flex-start;order:1;"
+                    }
+                },
+                {
+                    "element_id": "a9ee94e",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-12bb4889-1d64",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:26px;color:#b06d3e;line-height:36px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "789cdbe4",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-5c1f9b7a-50b3",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:55px;color:#58585a;line-height:69px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "4cb3b9be",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-2f9228a0-fc90",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#58585a;line-height:32px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "f27fea14",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-65b0138f-a131",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:22px;color:#58585a;line-height:32px;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "5902f275",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-654173fd-414b",
+                    "css": {
+                        "local-300-desktop": "width:292px;height:60px;padding:0px;margin-block-start:16px;margin-block-end:0px;margin-inline-start:0px;margin-inline-end:0px;border-radius:6px;background-color:#b06d3e;display:flex;gap:10px;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "f276aa3c",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-37a44713-4d77",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:16px;color:#ffffff;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "1eea610",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-3ee186cc-9327",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#ffffff;"
+                    }
+                }
+            ]
+        },
+        "S9-members": {
+            "element_id": "9e0cbd73",
+            "root_class": "e-c9bff8fa-724a",
+            "root_css": {
+                "local-300-desktop": "width:100%;padding-block-start:0px;padding-block-end:148px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#ffffff;display:flex;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "9e0cbd73",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-c9bff8fa-724a",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding-block-start:0px;padding-block-end:148px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#ffffff;display:flex;"
+                    }
+                },
+                {
+                    "element_id": "4611454b",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-35d9d3a1-385e",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;flex-direction:column;gap:24px;"
+                    }
+                },
+                {
+                    "element_id": "912bbccb",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-6cbf0fb3-2ea5",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:500;font-size:26px;color:#58585a;line-height:36px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "4e8d59c2",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-c458d71-e884",
+                    "css": {
+                        "local-300-desktop": "width:100%;height:95px;object-fit:contain;padding:0px;margin:0px;"
+                    }
+                }
+            ]
+        },
+        "S10-cta": {
+            "element_id": "b8f9d35b",
+            "root_class": "e-258d23be-6e3d",
+            "root_css": {
+                "local-300-desktop": "width:100%;min-height:224px;padding-block-start:40px;padding-block-end:40px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#b06d3e;display:flex;align-items:center;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "b8f9d35b",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-258d23be-6e3d",
+                    "css": {
+                        "local-300-desktop": "width:100%;min-height:224px;padding-block-start:40px;padding-block-end:40px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#b06d3e;display:flex;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "539e67e",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-f43f25b6-a558",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;gap:32px;justify-content:space-between;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "8c6322a",
+                    "elType": "widget",
+                    "widgetType": "e-heading",
+                    "class": "e-9b09af2e-d916",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:40px;color:#f5f5f5;line-height:69px;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "2cb1a030",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-357e7b98-fe35",
+                    "css": {
+                        "local-300-desktop": "width:308px;height:60px;padding:0px;margin:0px;border-radius:6px;background-color:#ffffff;display:flex;gap:10px;flex:0 0 auto;justify-content:center;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "46da6bba",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-3ff5fb4d-3f57",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:16px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "3ff71988",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-15e1f3e5-4390",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#58585a;"
+                    }
+                }
+            ]
+        },
+        "S11-footer": {
+            "element_id": "79579bd7",
+            "root_class": "e-3c1ef6c-f5dd",
+            "root_css": {
+                "local-300-desktop": "width:100%;padding-block-start:72px;padding-block-end:48px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#f8f8f8;display:flex;"
+            },
+            "layout_nodes": [
+                {
+                    "element_id": "79579bd7",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-3c1ef6c-f5dd",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding-block-start:72px;padding-block-end:48px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;background-color:#f8f8f8;display:flex;"
+                    }
+                },
+                {
+                    "element_id": "599e6cd",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-3339f246-9cad",
+                    "css": {
+                        "local-300-desktop": "width:calc(100% - 248px);max-width:1393px;padding:0px;margin-block-start:0px;margin-block-end:0px;margin-inline-start:auto;margin-inline-end:auto;display:flex;flex-direction:column;gap:48px;"
+                    }
+                },
+                {
+                    "element_id": "e09cba9f",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-58af9ff6-20e2",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:32px;justify-content:space-between;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "b5440874",
+                    "elType": "widget",
+                    "widgetType": "e-image",
+                    "class": "e-f71b67b9-e3e4",
+                    "css": {
+                        "local-300-desktop": "width:229px;height:80px;object-fit:contain;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "9fec087c",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-d45a59e9-ceec",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;flex-direction:column;gap:12px;"
+                    }
+                },
+                {
+                    "element_id": "feed365c",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-a42a6a0f-3e57",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:10px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "8bc66304",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-bcd7e005-51e1",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#b06d3e;"
+                    }
+                },
+                {
+                    "element_id": "34df8df1",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-44f8b36-b3c1",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;line-height:1;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "d8627bf5",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-21ef093e-32a1",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:10px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "32ac3f07",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-5d41ee80-a1a1",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#b06d3e;"
+                    }
+                },
+                {
+                    "element_id": "119f0e53",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-b121d1d2-eff2",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;line-height:1;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "fcf58a78",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-d517da1a-db34",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:10px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "6fa22b46",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-166e7270-82ff",
+                    "css": {
+                        "local-300-desktop": "width:14px;height:16px;color:#b06d3e;"
+                    }
+                },
+                {
+                    "element_id": "86761cdb",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-b9aec14f-752b",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;line-height:1;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "435dbe20",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-37c84dd8-c0ae",
+                    "css": {
+                        "local-300-desktop": "width:auto;padding:0px;margin:0px;display:flex;gap:12px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "a32af92a",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-da2c9123-7122",
+                    "css": {
+                        "local-300-desktop": "width:18px;height:18px;color:#58585a;"
+                    }
+                },
+                {
+                    "element_id": "4849a80b",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-fc93e3ec-f993",
+                    "css": {
+                        "local-300-desktop": "width:18px;height:18px;color:#58585a;"
+                    }
+                },
+                {
+                    "element_id": "6ca11ab2",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-fd9253b1-cd98",
+                    "css": {
+                        "local-300-desktop": "width:18px;height:18px;color:#58585a;"
+                    }
+                },
+                {
+                    "element_id": "43a8ea30",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-11d266bf-376a",
+                    "css": {
+                        "local-300-desktop": "width:auto;text-decoration:none;padding:0px;margin:0px;display:flex;gap:12px;align-items:center;"
+                    }
+                },
+                {
+                    "element_id": "820a97d5",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-eccffe11-7557",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "97f616f1",
+                    "elType": "widget",
+                    "widgetType": "e-svg",
+                    "class": "e-474eee6e-ce0c",
+                    "css": {
+                        "local-300-desktop": "width:16px;height:16px;color:#58585a;"
+                    }
+                },
+                {
+                    "element_id": "fdd816d3",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-3763b804-9edd",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:40px;justify-content:space-between;align-items:flex-start;"
+                    }
+                },
+                {
+                    "element_id": "ac85f25e",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-15d51b65-87eb",
+                    "css": {
+                        "local-300-desktop": "width:34%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:14px;"
+                    }
+                },
+                {
+                    "element_id": "a523a62",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-679f3346-c602",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:18px;color:#b06d3e;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "f5e5bda7",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-9d9b22dd-5601",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:24px;justify-content:space-between;"
+                    }
+                },
+                {
+                    "element_id": "748b3001",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-b13f16e3-c869",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "6d89311d",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-7ce37d83-45a7",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "5fb6c700",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-976f4baf-b41b",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:24px;justify-content:space-between;"
+                    }
+                },
+                {
+                    "element_id": "78369083",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-69513fe4-9fad",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "74f05191",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-a43af21e-da7e",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "9f076c0b",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-661054bb-d629",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:24px;justify-content:space-between;"
+                    }
+                },
+                {
+                    "element_id": "e7d780d0",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-c6e36c04-fc9d",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "575c012b",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-7022a368-b6d2",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "829641cf",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-27342f54-a7da",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:24px;justify-content:space-between;"
+                    }
+                },
+                {
+                    "element_id": "b266768e",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-235bfa26-bc2c",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "ba8ad2e5",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-6b1cb7c4-945b",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "a2c87ace",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-798b4723-f0ad",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:24px;justify-content:space-between;"
+                    }
+                },
+                {
+                    "element_id": "4a4c4f0d",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-38ff73a7-d4de",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "75bd5cad",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-c2fe1981-59f4",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "e84742",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-27d2287-2e63",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:24px;justify-content:space-between;"
+                    }
+                },
+                {
+                    "element_id": "e1475c53",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-98155d6e-c9ea",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "2c43879f",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-7b87ac1-c996",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "6a07c05f",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-53273f1e-4c4d",
+                    "css": {
+                        "local-300-desktop": "width:22%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:14px;"
+                    }
+                },
+                {
+                    "element_id": "1e35fbd8",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-7f3d72df-6b58",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:18px;color:#b06d3e;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "f263ba0b",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-3764f21-fd3d",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#b06d3e;text-transform:capitalize;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "cc608adf",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-5ab12300-c524",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;text-transform:capitalize;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "3350f0e0",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-98a3f09e-7d7a",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;text-transform:capitalize;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "1d313e92",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-ce66149a-2d03",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;text-transform:capitalize;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "67d9c2bb",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-654e16d8-468c",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;text-transform:capitalize;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "72587139",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-f2a066af-82dd",
+                    "css": {
+                        "local-300-desktop": "width:30%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:14px;"
+                    }
+                },
+                {
+                    "element_id": "2f6bd9e3",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-3577ecc-3e1c",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:700;font-size:18px;color:#b06d3e;line-height:1;text-transform:uppercase;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "2a65e2f1",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-56245303-c5cf",
+                    "css": {
+                        "local-300-desktop": "width:100%;padding:0px;margin:0px;display:flex;gap:32px;"
+                    }
+                },
+                {
+                    "element_id": "de2632ec",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-a0ab51fd-ef47",
+                    "css": {
+                        "local-300-desktop": "width:50%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:14px;"
+                    }
+                },
+                {
+                    "element_id": "60d82f50",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-ee2369a7-3962",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "1da6712f",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-fd5fd5d-8b41",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "7c4796fa",
+                    "elType": "e-flexbox",
+                    "widgetType": "",
+                    "class": "e-69b41622-18de",
+                    "css": {
+                        "local-300-desktop": "width:50%;padding:0px;margin:0px;display:flex;flex-direction:column;gap:14px;"
+                    }
+                },
+                {
+                    "element_id": "825a7b90",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-e9306981-f318",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "612e5f3d",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-1ee9c9b-3a76",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:16px;color:#58585a;padding:0px;margin:0px;"
+                    }
+                },
+                {
+                    "element_id": "4a2d6de9",
+                    "elType": "widget",
+                    "widgetType": "e-paragraph",
+                    "class": "e-c36aa243-fecf",
+                    "css": {
+                        "local-300-desktop": "font-family:Manrope;font-weight:400;font-size:14px;color:#58585a99;line-height:22px;text-align:center;padding-block-start:24px;padding-block-end:0px;padding-inline-start:0px;padding-inline-end:0px;margin:0px;border-block-start-width:1px;"
+                    }
+                }
+            ]
+        }
+    },
+    "total_elementor_classes_parsed": 183
+}

@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Page stylesheet: Contact Us (wrapper: .page-contact-us)
+   Figma: fbUQqiTccympP3F2njakpr — desktop 1:8, mobile/tablet 1:499
+   Grid tokens aligned with Encore p4 measurements (Figma 1640 / 124–1517).
+   ========================================================================== */
+
+body.page-id-252,
+.page-contact-us {
+  --container-max: 1393px;
+  --gutter-d: 124px;
+  --gutter-d-end: 123px;
+  --gutter-t: 65px;
+  --gutter-m: 65px;
+  --color-brand: #b06d3e;
+  --color-text-muted: #58585a;
+  --font-main: Manrope, sans-serif;
+  --map-h-d: 450px;
+}
+
+.page-contact-us :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
+  margin: 0;
+}
+
+.page-contact-us img {
+  display: block;
+}
+
+/* Map embed (user-supplied Google iframe via shortcode widget) */
+.page-contact-us .contact-us-map iframe {
+  display: block;
+  width: 100%;
+  min-height: var(--map-h-d);
+  border: 0;
+}
+
+/* Visual form (Elementor Pro Form unavailable — decorative fields) */
+.page-contact-us .contact-us-form-card .e-button {
+  background-color: var(--color-brand);
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .page-contact-us .contact-us-map iframe {
+    min-height: 380px;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-contact-us .contact-us-map iframe {
+    min-height: 320px;
+  }
+}

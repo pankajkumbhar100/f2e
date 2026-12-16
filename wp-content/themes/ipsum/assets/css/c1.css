@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Page stylesheet: c1 (wrapper: .page-c1)
+   Figma: fbUQqiTccympP3F2njakpr — desktop 1:8, mobile/tablet 1:499
+   Typography: Manrope only (user approval 16 Dec 2026).
+   ========================================================================== */
+
+body.page-id-145,
+.page-c1 {
+  --container-max: 1393px;
+  --gutter-d: 124px;
+  --gutter-d-end: 123px;
+  --gutter-t: 65px;
+  --gutter-m: 65px;
+  --color-brand: #b06d3e;
+  --color-text-muted: #58585a;
+  --font-main: Manrope, sans-serif;
+  --map-h-d: 450px;
+}
+
+.page-c1 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
+  margin: 0;
+}
+
+.page-c1 img {
+  display: block;
+}
+
+.page-c1,
+.page-c1 * {
+  font-family: var(--font-main);
+}
+
+/* Map block — Google Maps embed iframe (Shortcode widget) */
+.page-c1 .c1-map,
+.page-c1 .c1-map-embed {
+  display: block;
+  width: 100%;
+}
+
+.page-c1 .c1-map + .c1-map-embed iframe,
+.page-c1 .c1-map .c1-map-embed iframe,
+.page-c1 .c1-map iframe {
+  display: block;
+  width: 100%;
+  min-height: var(--map-h-d);
+  border: 0;
+}
+
+.page-c1 .c1-inner {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--gutter-d);
+  padding-right: var(--gutter-d-end);
+}
+
+/* Visual form — Elementor Pro Form not installed; decorative fields */
+.page-c1 .c1-form-card .e-button {
+  background-color: var(--color-brand);
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .page-c1 .c1-map iframe {
+    min-height: 380px;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-c1 .c1-map iframe {
+    min-height: 320px;
+  }
+}
+
+.page-c1 [data-id="234c9c56"] {
+  border-top: 1px solid #ddd;
+  padding-top: 24px;
+}

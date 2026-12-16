@@ -1,0 +1,69 @@
+/* ==========================================================================
+   Page stylesheet: page-4   (wrapper class: .page-page-4)
+   Figma: Patients-Page Godfn4gKg2IV8oewZgOEcK
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+
+.page-page-4 {
+  --container-max: 1318px;
+  --gutter-d: 161px;
+  --gutter-t: 37px;
+  --gutter-m: 37px;
+  --color-brand: #b06d3e;
+  --color-text: #58585a;
+  --color-text-light: #f5f5f5;
+  --color-bg-gray: #f8f8f8;
+  --font-main: Manrope, sans-serif;
+}
+
+.page-page-4 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
+  margin: 0;
+}
+
+.page-page-4 img {
+  display: block;
+}
+
+/* Figma 1:136 members row fade edges */
+.page-page-4 .page-4-members-fade-left,
+.page-page-4 .page-4-members-fade-right {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 77px;
+  height: 100%;
+}
+
+.page-page-4 .page-4-members-fade-left {
+  left: 0;
+  background: linear-gradient(to right, #fff, transparent);
+}
+
+.page-page-4 .page-4-members-fade-right {
+  right: 0;
+  background: linear-gradient(to left, #fff, transparent);
+}
+
+@media (max-width: 1024px) {
+  .page-page-4 .page-4-hide-tablet {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-page-4 .page-4-hide-mobile {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1025px) {
+  .page-page-4 .page-4-hide-desktop {
+    display: none !important;
+  }
+
+  /* Figma desktop: no site footer — hide footer section */
+  .page-page-4 .elementor-element-bf71cb86 {
+    display: none !important;
+  }
+}

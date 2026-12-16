@@ -1,0 +1,195 @@
+{
+  "source": "post 113 Elementor preview via browser CDP getBoundingClientRect",
+  "measured_at_utc": "2026-12-16T17:06:00Z",
+  "breakpoints": {
+    "desktop_1640": {
+      "viewport": 1640,
+      "sections": {
+        "header": {
+          "top": 0,
+          "left": 0,
+          "width": 1625,
+          "height": 197,
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "0px",
+          "maxWidth": "none"
+        },
+        "hero": {
+          "top": 197,
+          "left": 0,
+          "width": 1625,
+          "height": 379,
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "18px",
+          "maxWidth": "none"
+        },
+        "breadcrumb": {
+          "top": 576,
+          "left": 0,
+          "width": 1625,
+          "height": 94,
+          "padding": "78px 0px 0px",
+          "margin": "0px",
+          "maxWidth": "none"
+        },
+        "intro": {
+          "top": 670,
+          "left": 0,
+          "width": 1625,
+          "height": 1093,
+          "padding": "120px 0px 0px",
+          "margin": "0px",
+          "maxWidth": "none"
+        },
+        "visit": {
+          "top": 1523,
+          "left": 0,
+          "width": 1625,
+          "height": 1371,
+          "padding": "325px 0px 0px",
+          "margin": "-240px 0px 0px",
+          "maxWidth": "none"
+        },
+        "forms": {
+          "top": 2682,
+          "left": 0,
+          "width": 1625,
+          "height": 1104,
+          "padding": "356px 0px 152px",
+          "margin": "-212px 0px 0px",
+          "maxWidth": "none"
+        },
+        "members": {
+          "top": 3786,
+          "left": 0,
+          "width": 1625,
+          "height": 303,
+          "padding": "0px 0px 148px",
+          "margin": "0px",
+          "maxWidth": "none"
+        },
+        "cta": {
+          "top": 4089,
+          "left": 0,
+          "width": 1625,
+          "height": 224,
+          "padding": "40px 0px",
+          "margin": "0px",
+          "maxWidth": "none"
+        },
+        "footer": {
+          "top": 4313,
+          "left": 0,
+          "width": 1625,
+          "height": 598,
+          "padding": "72px 0px 48px",
+          "margin": "0px",
+          "maxWidth": "none"
+        }
+      },
+      "inner_containers_sample": [
+        {
+          "data_id": "595d5ca5",
+          "maxWidth": "1393px",
+          "width": 1393,
+          "left": 124,
+          "note": "header utility row container at full desktop width"
+        }
+      ]
+    },
+    "tablet_1024": {
+      "viewport": 1024,
+      "sections": {
+        "header": { "top": 0, "width": 1009, "height": 167, "paddingTop": "0px", "marginTop": "0px" },
+        "hero": { "top": 167, "width": 1009, "height": 379, "paddingTop": "0px", "marginTop": "0px" },
+        "breadcrumb": { "top": 546, "width": 1009, "height": 92, "paddingTop": "78px", "marginTop": "0px" },
+        "intro": { "top": 638, "width": 1009, "height": 987, "paddingTop": "72px", "marginTop": "0px" },
+        "visit": { "top": 1625, "width": 1009, "height": 2049, "paddingTop": "99px", "marginTop": "0px" },
+        "forms": { "top": 3674, "width": 1009, "height": 1172, "paddingTop": "80px", "marginTop": "0px" },
+        "members": { "top": 4846, "width": 1009, "height": 303, "paddingTop": "0px", "marginTop": "0px" },
+        "cta": { "top": 5149, "width": 1009, "height": 265, "paddingTop": "40px", "marginTop": "0px" },
+        "footer": { "top": 5414, "width": 1009, "height": 1193, "paddingTop": "72px", "marginTop": "0px" }
+      },
+      "tablet_css_note": "Container uses width calc(100% - 74px) at max-width 1024px (37px gutters each side in generated CSS — compare theme --gutter-t 65px)."
+    },
+    "mobile_480": {
+      "viewport": 480,
+      "sections": {
+        "header": {
+          "top": 0,
+          "width": 480,
+          "height": 167,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "marginTop": "0px"
+        },
+        "hero": {
+          "top": 167,
+          "width": 480,
+          "height": 379,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "marginTop": "0px"
+        },
+        "breadcrumb": {
+          "top": 546,
+          "width": 480,
+          "height": 92,
+          "paddingTop": "78px",
+          "paddingBottom": "0px",
+          "marginTop": "0px"
+        },
+        "intro": {
+          "top": 638,
+          "width": 480,
+          "height": 1124,
+          "paddingTop": "48px",
+          "paddingBottom": "0px",
+          "marginTop": "0px"
+        },
+        "visit": {
+          "top": 1762,
+          "width": 480,
+          "height": 2261,
+          "paddingTop": "99px",
+          "paddingBottom": "0px",
+          "marginTop": "0px"
+        },
+        "forms": {
+          "top": 4023,
+          "width": 480,
+          "height": 1302,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "marginTop": "0px"
+        },
+        "members": {
+          "top": 5325,
+          "width": 480,
+          "height": 303,
+          "paddingTop": "0px",
+          "paddingBottom": "148px",
+          "marginTop": "0px"
+        },
+        "cta": {
+          "top": 5628,
+          "width": 480,
+          "height": 265,
+          "paddingTop": "40px",
+          "paddingBottom": "40px",
+          "marginTop": "0px"
+        },
+        "footer": {
+          "top": 5893,
+          "width": 480,
+          "height": 1215,
+          "paddingTop": "72px",
+          "paddingBottom": "48px",
+          "marginTop": "0px"
+        }
+      }
+    }
+  }
+}
