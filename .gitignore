@@ -3,5 +3,3 @@ wp-config.php
 .DS_Store
 .idea/
 .vscode/
-node_modules/
-vendor/
