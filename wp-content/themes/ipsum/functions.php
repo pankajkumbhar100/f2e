@@ -92,7 +92,7 @@ add_action(
 	99
 );
 
-// Figma-to-Elementor p4 page stylesheet (user chose theme enqueue, Dec 2026).
+// Figma-to-Elementor p4 page stylesheet (user chose theme enqueue, Dec 2026). 
 add_action(
 	'wp_enqueue_scripts',
 	function () {
