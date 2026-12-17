@@ -4,8 +4,8 @@
 
 .elementor-page-214,
 .elementor-page-214 .page-new-patients-figma {
-  --container-max: 1318px;
-  --gutter-d: 166px;
+  --container-max: 1393px;
+  --gutter-d: 124px;
   --gutter-t: 18px;
   --gutter-m: 18px;
   --color-brand: #b06d3e;
@@ -59,16 +59,78 @@
   min-height: 387px;
 }
 
-.elementor-page-214 .elementor-element-1f6d27b0 {
+/* —— Brown band cluster (photo → band → cards), p4 desktop refs —— */
+
+/* Woman photo: pulls into band (Figma / p4: −240px); width aligned with intro on desktop */
+/* Atomic image widget has no .elementor-element-7f499d31 wrapper — target photo section */
+.elementor-page-214 .elementor-element-9aad9979 {
   position: relative;
+  z-index: 2;
+  margin-bottom: -240px;
+  padding-top: 157px;
+  padding-bottom: 0;
+  padding-left: var(--gutter-t);
+  padding-right: var(--gutter-t);
+  box-sizing: border-box;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow: visible;
+  line-height: 0;
 }
 
+.elementor-page-214 .elementor-element-9aad9979 img {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 559px;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 8px;
+  line-height: normal;
+}
+
+/* Faces band: full-bleed image + brown wash (Figma / hero #B06D3E ~70%) */
+.elementor-page-214 .elementor-element-1f6d27b0,
+.elementor-page-214 .elementor-element-1f6d27b0.e-e715ab75-3643 {
+  position: relative;
+  z-index: 1;
+  margin-top: -240px;
+  padding-top: 325px !important;
+  padding-bottom: 140px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  background-color: #b06d3e !important;
+  background-image: linear-gradient(
+      rgba(176, 109, 62, 0.7),
+      rgba(176, 109, 62, 0.7)
+    ),
+    url("http://localhost/f2e/wp-content/uploads/2026/12/31c6dc457aedba016345c19deaf5d9f543b44448.jpg") !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  overflow: visible;
+}
+
+/* Fallback wash if Elementor class regenerates with a broken image URL */
 .elementor-page-214 .elementor-element-1f6d27b0::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(176, 109, 62, 0.55);
+  background-color: #b06d3e;
+  opacity: 0.35;
   pointer-events: none;
+  z-index: 0;
+}
+
+.elementor-page-214 .elementor-element-1f6d27b0 > .e-con-inner,
+.elementor-page-214 .elementor-element-1f6d27b0 > .elementor-element {
+  position: relative;
+  z-index: 1;
 }
 
 .elementor-page-214 .elementor-element-dfebbe58 h2,
@@ -77,21 +139,240 @@
   white-space: nowrap;
 }
 
-.elementor-page-214 .npf-photo-overlap {
-  margin-bottom: -200px;
+/* First-visit copy inside band (p4 atomic classes — Elementor frontend CSS omits cloned subtree) */
+.elementor-page-214 .elementor-element-1f6d27b0 {
+  overflow: visible;
 }
 
-.elementor-page-214 .npf-cards-overlap {
-  margin-top: -160px;
+/* Redundant with section BG — hide so it cannot collapse (0 height) and block the wash */
+.elementor-page-214 .elementor-element-1f6d27b0 .e-6553e8a3-866e {
+  display: none !important;
+}
+
+.elementor-page-214 .elementor-element-1f6d27b0 .e-6aaa040d-2769 {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 80px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  box-sizing: border-box;
+}
+
+/* Desktop: align First Visit copy to intro-inner (Expert Dental Care…) */
+@media (min-width: 1025px) {
+  .elementor-page-214 .elementor-element-1f6d27b0,
+  .elementor-page-214 .elementor-element-1f6d27b0.e-e715ab75-3643 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  .elementor-page-214 .elementor-element-dfd76132.e-77c9dff7-e430,
+  .elementor-page-214 .elementor-element-dfd76132 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  .elementor-page-214 .e-ffe813d8-7aa6,
+  .elementor-page-214 .elementor-element-1f6d27b0 .e-6aaa040d-2769 {
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .elementor-page-214 .elementor-element-9aad9979 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  .elementor-page-214 .elementor-element-9aad9979 img {
+    max-width: 1400px;
+  }
+}
+
+.elementor-page-214 .e-4f7121ed-bfc2 {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.elementor-page-214 .e-380e0efb-ceb9 {
+  width: 46%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.elementor-page-214 .e-2a711c4d-1f9f {
+  font-family: Manrope, sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  color: #ffffff;
+  line-height: 36px;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.elementor-page-214 .e-7eca3627-878c {
+  font-family: Manrope, sans-serif;
+  font-weight: 500;
+  font-size: 55px;
+  color: #ffffff;
+  line-height: 69px;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0;
+}
+
+.elementor-page-214 .e-11c028-2d1a {
+  font-family: Manrope, sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #ffffff;
+  line-height: 32px;
+  padding: 0;
+  margin: 0;
+}
+
+.elementor-page-214 .e-facb32ed-e98c {
+  width: 48%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.elementor-page-214 .e-753b44e3-9b14 {
+  font-family: Manrope, sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  color: #ffffff;
+  line-height: 36px;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0;
+}
+
+.elementor-page-214 .e-2f65f154-b61c {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 32px;
+}
+
+.elementor-page-214 .e-af40e610-df26,
+.elementor-page-214 .e-eaa273e0-4f8e {
+  width: 50%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.elementor-page-214 .e-7d0e64a-4bd4,
+.elementor-page-214 .e-acb64fb5-f5df,
+.elementor-page-214 .e-9f38bbed-c7b5,
+.elementor-page-214 .e-a83cecc5-0f0c,
+.elementor-page-214 .e-e02445e3-5d2a,
+.elementor-page-214 .e-8fb682fb-8c0a {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.elementor-page-214 .e-dbcda8c6-ab9d,
+.elementor-page-214 .e-1dedd907-344a,
+.elementor-page-214 .e-d6996258-c775,
+.elementor-page-214 .e-6991270f-1590,
+.elementor-page-214 .e-8f1ef5a5-d1cc,
+.elementor-page-214 .e-d4e45141-e3a9,
+.elementor-page-214 .e-55510071-0a0c,
+.elementor-page-214 .e-31c87ad9-6e89,
+.elementor-page-214 .e-1b5d665f-2c89 {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  color: #ffffff;
+}
+
+.elementor-page-214 .e-e4031705-db88,
+.elementor-page-214 .e-e70c3954-31ee,
+.elementor-page-214 .e-72e34abc-11f9,
+.elementor-page-214 .e-1164a585-7bfd,
+.elementor-page-214 .e-bec80b13-57eb,
+.elementor-page-214 .e-72e33c0-b3a8,
+.elementor-page-214 .e-b6bf0b76-3c8a,
+.elementor-page-214 .e-e23b2af3-0e89,
+.elementor-page-214 .e-4b25a292-7f1e {
+  font-family: Manrope, sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #ffffff;
+  line-height: 30px;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+/* Cards overlap band bottom (negative margin only) */
+.elementor-page-214 .elementor-element-a323662f,
+.elementor-page-214 .elementor-element-a770cca6 {
+  margin-top: -200px;
+  margin-bottom: 0;
+  position: relative;
+  z-index: 4;
+  width: 100%;
+}
+
+.elementor-page-214 .elementor-element-a323662f > .e-con,
+.elementor-page-214 .elementor-element-a323662f > .e-flexbox,
+.elementor-page-214 .elementor-element-3e10bffd,
+.elementor-page-214 .elementor-element-a770cca6 .e-eb626650-792e,
+.elementor-page-214 .elementor-element-a770cca6 > .e-con,
+.elementor-page-214 .elementor-element-a770cca6 > .e-flexbox {
+  width: calc(100% - (var(--gutter-d) * 2));
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Forms: light grey below cards — clear card/+ overflow */
+.elementor-page-214 .elementor-element-f5ada0a7 {
+  padding-top: 96px;
+  background-color: var(--color-forms-bg);
 }
 
 .elementor-page-214 .npf-card-plus {
   margin-top: -24px;
 }
 
-.elementor-page-214 .npf-members-logos img {
+.elementor-page-214 .npf-members-logos img,
+.elementor-page-214 .elementor-element-203c2a43 img {
   filter: grayscale(100%);
   object-fit: contain;
+}
+
+/* Fifth logo slot: ADA is bundled in NC Dental PNG — hide duplicate widget */
+.elementor-page-214 .elementor-element-4f9f460 {
+  display: none;
 }
 
 .elementor-page-214 .npf-nav-mobile {
@@ -154,12 +435,70 @@
     flex-direction: column;
   }
 
-  .elementor-page-214 .npf-photo-overlap {
-    margin-bottom: -120px;
+  .elementor-page-214 .elementor-element-9aad9979 {
+    margin-bottom: -140px;
   }
 
-  .elementor-page-214 .npf-cards-overlap {
-    margin-top: -80px;
+  .elementor-page-214 .elementor-element-9aad9979 {
+    padding-top: 80px;
+    padding-left: var(--gutter-t) !important;
+    padding-right: var(--gutter-t) !important;
+  }
+
+  .elementor-page-214 .elementor-element-9aad9979 img {
+    height: 380px;
+    max-width: 100%;
+  }
+
+  .elementor-page-214 .elementor-element-1f6d27b0 {
+    margin-top: -140px;
+    padding-top: 220px;
+    padding-bottom: 100px;
+  }
+
+  .elementor-page-214 .elementor-element-a323662f,
+  .elementor-page-214 .elementor-element-a770cca6 {
+    margin-top: -120px;
+  }
+
+  .elementor-page-214 .elementor-element-f5ada0a7 {
+    padding-top: 64px;
+  }
+
+  .elementor-page-214 .elementor-element-1f6d27b0,
+  .elementor-page-214 .elementor-element-1f6d27b0.e-e715ab75-3643 {
+    padding-left: var(--gutter-t) !important;
+    padding-right: var(--gutter-t) !important;
+  }
+
+  .elementor-page-214 .elementor-element-1f6d27b0 .e-6aaa040d-2769 {
+    width: 100%;
+    max-width: none;
+  }
+
+  .elementor-page-214 .e-4f7121ed-bfc2 {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .elementor-page-214 .e-380e0efb-ceb9,
+  .elementor-page-214 .e-facb32ed-e98c {
+    width: 100%;
+  }
+
+  .elementor-page-214 .e-2f65f154-b61c {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .elementor-page-214 .e-af40e610-df26,
+  .elementor-page-214 .e-eaa273e0-4f8e {
+    width: 100%;
+  }
+
+  .elementor-page-214 .e-7eca3627-878c {
+    font-size: 40px;
+    line-height: 48px;
   }
 }
 

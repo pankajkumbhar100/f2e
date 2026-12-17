@@ -105,13 +105,16 @@ class BLD_Link_Checker {
 		);
 
 		foreach ( $links as $i => $link ) {
-			if ( ! empty( $link['is_empty_url'] ) ) {
+			if ( ! empty( $link['is_hash_url'] ) ) {
+				$links[ $i ]['status_code']  = '#';
+				$links[ $i ]['status_label'] = 'broken';
+			} elseif ( ! empty( $link['is_empty_url'] ) ) {
 				$links[ $i ]['status_code']  = 'EMPTY';
 				$links[ $i ]['status_label'] = 'broken';
 			}
 
 			$url = $link['url'];
-			if ( empty( $link['is_empty_url'] ) && isset( $cache[ $url ] ) ) {
+			if ( empty( $link['is_empty_url'] ) && empty( $link['is_hash_url'] ) && isset( $cache[ $url ] ) ) {
 				$links[ $i ]['status_code']  = (string) $cache[ $url ]['code'];
 				$links[ $i ]['status_label'] = $cache[ $url ]['label'];
 			}

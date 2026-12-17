@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Page stylesheet: patient   (wrapper: .page-patient)
+   Figma: Patients-Page Godfn4gKg2IV8oewZgOEcK — body sections only; theme header/footer.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+
+.elementor-page-350 .page-patient,
+.page-patient {
+  --container-max: 1393px;
+  --gutter-d: 124px;
+  --gutter-d-end: 123px;
+  --gutter-t: 65px;
+  --gutter-m: 65px;
+  --card-gap-d: 57px;
+  --card-gap-d-2: 60px;
+  --card-stack-gap-m: 40.24px;
+  --hero-h-d: 379px;
+  --color-brand: #b06d3e;
+  --color-text-muted: #58585a;
+  --color-text: #58585a;
+  --color-text-light: #f5f5f5;
+  --color-bg-gray: #f8f8f8;
+  --font-main: Manrope, sans-serif;
+}
+
+/* Root stack fix (Elementor flexbox default row on base class) */
+.elementor-page-350 .elementor-element-0a362844 {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  width: 100% !important;
+  max-width: none !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.elementor-page-350 .elementor-element-0a362844 > .elementor-element {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.elementor-page-350 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
+  margin: 0;
+}
+
+.elementor-page-350 img {
+  display: block;
+}
+
+.elementor-page-350 .p4-photo-bleed img,
+.elementor-page-350 .patient-photo-bleed img {
+  object-fit: cover;
+}
+
+.elementor-page-350 .patient-members-logos img {
+  filter: grayscale(100%);
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .elementor-page-350 .patient-hide-tablet {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementor-page-350 .patient-hide-mobile {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1025px) {
+  .elementor-page-350 .patient-hide-desktop {
+    display: none !important;
+  }
+}

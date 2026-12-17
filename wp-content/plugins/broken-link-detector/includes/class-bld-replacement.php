@@ -53,16 +53,18 @@ class BLD_Replacement {
 				'message' => __( 'Could not verify link location on this post.', 'broken-link-detector' ),
 			);
 		}
-		$original_is_empty = BLD_URL_Extractor::is_empty_placeholder( $original_url );
-		$located_is_empty  = ! empty( $located['is_empty_url'] ) || BLD_URL_Extractor::is_empty_placeholder( $located['url'] ?? '' );
+		$original_is_placeholder = BLD_URL_Extractor::is_non_http_placeholder_url( $original_url );
+		$located_is_placeholder  = ! empty( $located['is_empty_url'] )
+			|| ! empty( $located['is_hash_url'] )
+			|| BLD_URL_Extractor::is_non_http_placeholder_url( $located['url'] ?? '' );
 
-		if ( $original_is_empty xor $located_is_empty ) {
+		if ( $original_is_placeholder xor $located_is_placeholder ) {
 			return array(
 				'status'  => 'skipped',
 				'message' => __( 'Original URL does not match current content.', 'broken-link-detector' ),
 			);
 		}
-		if ( ! $original_is_empty && $located['url'] !== $original_url && rawurldecode( $located['url'] ) !== rawurldecode( $original_url ) ) {
+		if ( ! $original_is_placeholder && $located['url'] !== $original_url && rawurldecode( $located['url'] ) !== rawurldecode( $original_url ) ) {
 			return array(
 				'status'  => 'skipped',
 				'message' => __( 'Original URL does not match current content.', 'broken-link-detector' ),
@@ -157,6 +159,7 @@ class BLD_Replacement {
 
 		$kind          = isset( $row['element_kind'] ) ? $row['element_kind'] : '';
 		$match_empty   = BLD_URL_Extractor::is_empty_placeholder( $original_url );
+		$match_hash    = BLD_URL_Extractor::is_hash_placeholder( $original_url );
 
 		if ( in_array( $attr, array( 'href', 'src', 'srcset', 'data-link', 'formaction' ), true ) ) {
 			if ( in_array( $kind, array( 'anchor', 'button' ), true ) && $attr === 'href' ) {
@@ -184,6 +187,10 @@ class BLD_Replacement {
 						}
 					} elseif ( $match_empty ) {
 						if ( ! BLD_URL_Extractor::is_empty_attribute_value( $value, $has_attr ) ) {
+							continue;
+						}
+					} elseif ( $match_hash ) {
+						if ( ! BLD_URL_Extractor::is_hash_placeholder( $value ) ) {
 							continue;
 						}
 					} elseif ( trim( $value ) !== trim( $original_url ) && rawurldecode( $value ) !== rawurldecode( $original_url ) ) {

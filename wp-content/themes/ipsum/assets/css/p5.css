@@ -1,50 +1,47 @@
 /* ==========================================================================
    Page stylesheet: p5 (wrapper class: .page-p5)
-   Figma: Encore Contact Us fbUQqiTccympP3F2njakpr — desktop 1:8, mobile/tablet 1:499
+   Figma: Patients Page ZO2y5GIw7FYELoF4chZlcu — desktop 1:102, mobile/tablet 1:433
+   Layout/spacing in Elementor; filters, resets, and grid tokens here.
    ========================================================================== */
 
-body.page-id-119,
+/* 1. Variables (Phase A measurements) */
+body.page-id-368 .page-p5,
 .page-p5 {
   --container-max: 1393px;
   --gutter-d: 124px;
   --gutter-d-end: 123px;
   --gutter-t: 65px;
   --gutter-m: 65px;
+  --card-gap-d: 57px;
+  --card-gap-d-2: 60px;
+  --card-stack-gap-m: 40.24px;
+  --hero-h-d: 379px;
+  --header-h-d: 197px;
   --color-brand: #b06d3e;
   --color-text-muted: #58585a;
   --font-main: Manrope, sans-serif;
 }
 
-body.page-id-119 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure),
+/* 2. Scoped reset */
+body.page-id-368 .page-p5 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure),
 .page-p5 :is(p, h1, h2, h3, h4, h5, h6, ul, ol, figure) {
   margin: 0;
 }
-
-body.page-id-119 img,
+body.page-id-368 .page-p5 img,
 .page-p5 img {
   display: block;
 }
 
-/* CF7 submit button — brand brown (form widget 1:8) */
-body.page-id-119 .wpcf7-form input[type="submit"] {
-  background-color: var(--color-brand);
-  color: #fff;
-  border: 0;
-  padding: 14px 28px;
-  text-transform: uppercase;
-  font-weight: 700;
-  cursor: pointer;
-  width: 100%;
+/* 3. Helpers */
+.page-p5 .p5-patients-photo-bleed img,
+.page-p5 .p4-photo-bleed img {
+  object-fit: cover;
 }
 
-body.page-id-119 .wpcf7-form .wpcf7-form-control:not([type="submit"]) {
-  width: 100%;
-  margin-top: 6px;
-  margin-bottom: 16px;
-}
-
+/* 4. Tablet (max-width: 1024px) */
 @media (max-width: 1024px) {
 }
 
+/* 5. Mobile (max-width: 767px) */
 @media (max-width: 767px) {
 }

@@ -1,23 +1,40 @@
 # Build log — New Patients (new-patients-figma)
 
-## Page setup (16 Dec 2026)
+## 17 Dec 2026 — Phase B (approved)
 
-- Trashed draft **ID 9** (previous `new-patients-figma` slug).
-- Created new draft **ID 214**, slug `new-patients-figma`, **Elementor Canvas**.
-- Cloned Elementor document from published reference **ID 42** (`new-patients-figma-2`), then edited JSON per approvals:
-  - Brown band **background only** (removed `band-inner` content; set BG attachment **224**).
-  - Hero BG attachment **215**; overlays via page CSS (`::before` 70% brand).
-  - Copyright updated to user-approved Distinctive Dental Concepts string.
-  - Image widget attachment IDs refreshed for supplied assets.
-- Media: uploads **215–227** (large JPGs via `media_handle_sideload`; MCP upload for files ≤2MB).
-- Theme: added `new-patients-figma.css` enqueue + mobile menu / back-to-top JS in `functions.php` (same pattern as page-1).
+### Page
+| Field | Value |
+|---|---|
+| ID | **214** |
+| Title | New Patients |
+| Slug | `new-patients-figma` |
+| Status | **Draft** (not published) |
+| Template | Elementor Canvas |
+| Edit | http://localhost/f2e/wp-admin/post.php?post=214&action=elementor |
 
-## Sections
+### Work this session
+- Used existing draft **214** (slug already `new-patients-figma`; no new post created).
+- **Inserted three overlap cards** (cloned from p4 post 113 `647ab78a`) — prior build omitted this section.
+- Hero BG attachment **355** (`new_patient_bg.webp`).
+- Card icons: PNG rasterized from supplied `Union*.svg` → Media **359–361** (SVG direct upload blocked via CLI).
+- Member logos **323–326**; duplicate ADA widget hidden via CSS (`elementor-element-4f9f460`).
+- Copyright string set per approved Distinctive Dental Concepts line.
+- Typography keys in JSON: **Avenir → Manrope** pass.
+- Elementor revision **228** synced with post meta after JSON edits (preview was stale otherwise).
 
-Header (utility + main + mobile accordion), hero, breadcrumb, intro, woman photo, brown band, three cards, forms, members, CTA, footer — all present in document tree.
+### Sections present
+Header, hero, breadcrumb, intro, woman photo, brown band (BG only), **three cards**, forms, members, CTA, footer.
 
-## NOT VERIFIED this session
+### Scripts (run folder)
+- `patch-page-214.php` — initial cards insert
+- `replace-cards-section.php` — full p4 cards subtree (renders correctly)
+- `fix-card-icons.php`, `fix-classes-format.php`
 
-- Per-breakpoint Figma px audit (Figma MCP file access blocked).
-- Full viewport matrix 1920→360 with computed spacing tables.
-- Figma PNG export vs frontend diff images.
+### Stylesheet
+`wp-content/themes/ipsum/assets/css/new-patients-figma.css` — enqueued from theme `functions.php` for slug `new-patients-figma`.
+
+### NOT VERIFIED
+- Full Figma px audit (MCP file blocked).
+- Viewport matrix with computed spacing tables.
+- Card `+` icons (still FA placeholders from p4 clone).
+- Members edge fade masks.

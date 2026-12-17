@@ -17,18 +17,20 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
  */
 class BLD_Report {
 
-	const COL_PAGE     = 'A';
-	const COL_SELECTOR = 'B';
-	const COL_URL      = 'C';
-	const COL_STATUS   = 'D';
-	const COL_REPLACE  = 'E';
-	const COL_META_ID  = 'F';
-	const COL_POST_ID  = 'G';
-	const COL_POST_TYPE = 'H';
-	const COL_STORAGE  = 'I';
-	const COL_JSON_PATH = 'J';
-	const COL_ATTRIBUTE = 'K';
-	const COL_DOM_INDEX = 'L';
+	const COL_PAGE      = 'A';
+	const COL_SELECTOR  = 'B';
+	const COL_URL       = 'C';
+	const COL_LINK_TEXT     = 'D';
+	const COL_LINK_LOCATION = 'E';
+	const COL_STATUS        = 'F';
+	const COL_REPLACE       = 'G';
+	const COL_META_ID       = 'H';
+	const COL_POST_ID       = 'I';
+	const COL_POST_TYPE     = 'J';
+	const COL_STORAGE       = 'K';
+	const COL_JSON_PATH     = 'L';
+	const COL_ATTRIBUTE     = 'M';
+	const COL_DOM_INDEX     = 'N';
 
 	/**
 	 * Generate XLSX from link rows.
@@ -40,6 +42,7 @@ class BLD_Report {
 	public static function generate( array $links, $scan_id ) {
 		BLD_Plugin::ensure_reports_dir();
 
+		$links = BLD_URL_Extractor::deduplicate_records( $links );
 		$links = self::filter_export_links( $links );
 
 		$spreadsheet = new Spreadsheet();
@@ -112,7 +115,7 @@ class BLD_Report {
 	 * @return bool
 	 */
 	public static function is_http_200_link( array $link ) {
-		if ( ! empty( $link['is_empty_url'] ) ) {
+		if ( ! empty( $link['is_empty_url'] ) || ! empty( $link['is_hash_url'] ) ) {
 			return false;
 		}
 		$code = isset( $link['status_code'] ) ? trim( (string) $link['status_code'] ) : '';
@@ -143,7 +146,9 @@ class BLD_Report {
 			self::COL_PAGE      => __( 'Page Name', 'broken-link-detector' ),
 			self::COL_SELECTOR  => __( 'Selector', 'broken-link-detector' ),
 			self::COL_URL       => __( 'Link / URL', 'broken-link-detector' ),
-			self::COL_STATUS    => __( 'Status Code', 'broken-link-detector' ),
+			self::COL_LINK_TEXT     => __( 'Link Text', 'broken-link-detector' ),
+			self::COL_LINK_LOCATION => __( 'Location', 'broken-link-detector' ),
+			self::COL_STATUS        => __( 'Status Code', 'broken-link-detector' ),
 			self::COL_REPLACE   => __( 'Replace With', 'broken-link-detector' ),
 			self::COL_META_ID   => 'Location ID',
 			self::COL_POST_ID   => 'Post ID',
@@ -169,6 +174,14 @@ class BLD_Report {
 		$sheet->setCellValue( self::COL_PAGE . $row_num, $link['page_name'] );
 		$sheet->setCellValue( self::COL_SELECTOR . $row_num, $link['selector'] );
 		$sheet->setCellValue( self::COL_URL . $row_num, $link['url'] );
+		$sheet->setCellValue(
+			self::COL_LINK_TEXT . $row_num,
+			isset( $link['link_text'] ) ? (string) $link['link_text'] : ''
+		);
+		$sheet->setCellValue(
+			self::COL_LINK_LOCATION . $row_num,
+			isset( $link['link_location'] ) ? (string) $link['link_location'] : 'Content'
+		);
 		$sheet->setCellValue( self::COL_STATUS . $row_num, $link['status_code'] );
 		$sheet->setCellValue( self::COL_REPLACE . $row_num, '' );
 		$sheet->setCellValue( self::COL_META_ID . $row_num, $link['location_id'] );
@@ -186,7 +199,7 @@ class BLD_Report {
 	 * @param Worksheet $sheet Sheet.
 	 */
 	private static function hide_metadata_columns( Worksheet $sheet ) {
-		foreach ( array( 'F', 'G', 'H', 'I', 'J', 'K', 'L' ) as $col ) {
+		foreach ( array( 'H', 'I', 'J', 'K', 'L', 'M', 'N' ) as $col ) {
 			$sheet->getColumnDimension( $col )->setVisible( false );
 		}
 	}

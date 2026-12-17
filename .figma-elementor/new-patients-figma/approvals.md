@@ -11,4 +11,6 @@ Recorded from user message — binding for Phase B.
 | 5 | Responsive | **Tablet and mobile:** both follow Figma frame **`411:2228`** (mobile artboard). No separate tablet interpolation. Apply at Elementor **tablet ≤1024** and **mobile ≤767** using the same mobile layout rules (spacing/stacking per that frame; exact px **NOT VERIFIED** until Dev Mode in Phase B). |
 | 6 | Typography | **Manrope** only — one family, no fallback stack. |
 
-**Phase A status:** **COMPLETE** — ready for Phase B when user sends go-ahead.
+**Phase A status:** **COMPLETE**
+
+**Phase B:** User approved 17 Dec 2026 — build executed on draft **214** (`new-patients-figma`).

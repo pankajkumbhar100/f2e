@@ -381,6 +381,29 @@ add_action(
 	99
 );
 
+// Figma-to-Elementor Patient page stylesheet (draft patient) — dev enqueue; see templates/enqueue-snippet.php in figma-to-elementor plugin.
+add_action(
+	'wp_enqueue_scripts',
+	function () {
+		$post = get_queried_object();
+		if ( ! ( $post instanceof WP_Post ) || 'page' !== $post->post_type || 'patient' !== $post->post_name ) {
+			return;
+		}
+		$rel  = '/assets/css/patient.css';
+		$path = get_template_directory() . $rel;
+		if ( ! file_exists( $path ) ) {
+			return;
+		}
+		wp_enqueue_style(
+			'patient-page-styles',
+			get_template_directory_uri() . $rel,
+			array( 'elementor-frontend' ),
+			(string) filemtime( $path )
+		);
+	},
+	99
+);
+
 // Figma-to-Elementor Patients Page (patients-page) stylesheet — user approved parent theme enqueue, Dec 2026.
 add_action(
 	'wp_enqueue_scripts',

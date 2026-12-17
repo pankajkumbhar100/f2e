@@ -42,9 +42,22 @@ Use **user §4** as the authoritative copy for listed sections. Additional text 
 | Body p1 | `We are committed to educating you about your dental needs and will answer any questions you may have concerning your treatment.` |
 | Body p2 | `Our goal is to provide you with the highest level of dental care available today. Thank you for your confidence in our dental office and we look forward to meeting you.` |
 
-## Brown band (§4.4–5)
+## Brown band / First visit (§4.4–5, Figma `1:179`–`1:221`)
 
-**Approved:** Full-bleed faces background (`31c6dc457aedba016345c19deaf5d9f543b44448.jpg`) + color overlay in a single container. **No text or checklist** on this band. Woman photo and three cards overlap per §4 (negative margins).
+| Element | Copy |
+|---|---|
+| Eyebrow | `FIRST VISIT` (uppercase per design screenshot) |
+| Heading | `WE PROVIDE ALL ASPECTS OF YOUR DENTAL HEALTH` |
+| Body | `During your visit, we will answer any and all questions about your oral health. We will provide a detailed financial consultation to ensure your treatments are timed effectively and affordably.` |
+| Subhead | `Your First Visit With Us May Include:` |
+| Check 1 | `Comprehensive Oral Examination` |
+| Check 2 | `Full Mouth Digital X-Rays` |
+| Check 3 | `Oral Cancer Screening` |
+| Check 4 | `Oral Hygiene Instruction` |
+| Check 5 | `Teeth Cleaning` |
+| Check 6 | `One-On-One Consultation With Our Dentist` |
+
+Full-bleed faces BG (`31c6dc457…jpg`) + brown overlay. Two-column desktop layout with checkmark icons. Woman photo and three cards overlap per §4 (negative margins). **Source:** p4 post 113 `visit-*` subtree (17 Dec — user flag: copy was missing vs Figma).
 
 ## Three cards (§4.5)
 

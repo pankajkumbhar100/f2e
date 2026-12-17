@@ -113,7 +113,7 @@ class BLD_Admin {
 			<div class="bld-panel">
 				<h2><?php esc_html_e( 'Website Link Scanner', 'broken-link-detector' ); ?></h2>
 				<p class="description">
-					<?php esc_html_e( 'Scans pages, posts, and custom post types for anchor, button, and image URLs in post content. The Excel report lists every issue except links that returned HTTP 200.', 'broken-link-detector' ); ?>
+					<?php esc_html_e( 'Scans pages, posts, and custom post types for anchor, button, and image URLs in post content and Elementor page data. The Excel report lists every issue except links that returned HTTP 200, with Link Text and Location (header, footer, or content section) so placeholder # links are easy to tell apart.', 'broken-link-detector' ); ?>
 				</p>
 
 				<p>

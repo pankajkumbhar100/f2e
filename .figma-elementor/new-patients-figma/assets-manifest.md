@@ -1,6 +1,6 @@
 # Assets manifest — New Patients (Phase A, planned)
 
-All files verified on disk at `/var/www/html/localWP/wp-content/themes/ipsum/assets/images/` (mirrored on f2e theme path).
+Raster/SVG core set verified on **both** `localWP` and `f2e` theme paths. **Four member PNGs exist only on localWP** (missing under `/var/www/html/f2e/wp-content/themes/ipsum/assets/images/` as of 17 Dec 2026) — Phase B must **add** copies to f2e (or import straight into Media Library from localWP path) without modifying originals.
 
 ## User-supplied raster/SVG
 

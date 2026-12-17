@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Broken Link Detector
- * Description:       Scans the site for links in post content, checks HTTP status, exports an Excel report, and supports bulk URL replacement.
+ * Description:       Scans post content and Elementor page data for links, checks HTTP status, exports an Excel report, and supports bulk URL replacement.
  * Version:           1.0.0
  * Requires at least: 5.9
  * Requires PHP:      7.4
@@ -20,8 +20,10 @@ define( 'BLD_PLUGIN_FILE', __FILE__ );
 define( 'BLD_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BLD_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'BLD_UPLOAD_SUBDIR', 'broken-link-detector' );
-/** Set true to scan and replace URLs in Elementor JSON meta. */
-define( 'BLD_ELEMENTOR_ENABLED', false );
+/** Set false to skip scanning/replacing URLs in Elementor JSON meta (_elementor_data). */
+if ( ! defined( 'BLD_ELEMENTOR_ENABLED' ) ) {
+	define( 'BLD_ELEMENTOR_ENABLED', true );
+}
 
 $autoload = BLD_PLUGIN_DIR . 'vendor/autoload.php';
 if ( ! file_exists( $autoload ) ) {
